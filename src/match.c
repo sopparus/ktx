@@ -2512,6 +2512,17 @@ static qbool match_can_cancel_demo(void)
 	return (g_globalvars.time - match_start_time) < k_demo_mintime;
 }
 
+// A match stopped by a break did not finish, so its demo is removed.
+void EndMatchByBreak(void)
+{
+	if (race_can_cancel_demo() && !strnull(cvar_string("serverdemo")))
+	{
+		localcmd("sv_democancel\n");
+	}
+
+	EndMatch(0);
+}
+
 // Whenever a countdown or match stops, remove the timer and reset everything.
 // also stop/cancel demo recording
 void StopTimer(int removeDemo)

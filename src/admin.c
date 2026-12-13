@@ -736,7 +736,7 @@ void AdminForceBreak(void)
 
 	G_bprint(2, "%s forces a break!\n", self->netname);
 
-	EndMatch(0);
+	EndMatchByBreak();
 }
 
 void AdminForceMap(void)

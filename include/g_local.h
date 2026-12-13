@@ -926,6 +926,7 @@ qbool VoteMapSpecific(char *map);
 // match.c
 
 void EndMatch(float skip_log);
+void EndMatchByBreak(void);
 void StatsToFile(void);
 
 // grapple.c

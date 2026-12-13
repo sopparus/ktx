@@ -644,7 +644,7 @@ void vote_check_break(void)
 
 		G_bprint(2, "%s\n", redtext("Match stopped by majority vote"));
 
-		EndMatch(0);
+		EndMatchByBreak();
 	}
 }
 
